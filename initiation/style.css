@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300;400;500;600&display=swap');
+
+body {
+  font-family: 'Shantell Sans', cursive;
+}
+
+.recette { 
+    background-color: lightgray;
+    width:60% ;
+    text-align: center;
+    margin: auto;
+    border:2px solid orange
+}
+  /* Styliser la div avec sa couleur de fobackground-color;lighting-grend, sa bordure, centrer son contenu, lui mettre une largeur de 60% et la centrer dans la page */
+
+
+img {
+  
+}
+
+h2 {color: rgb(165, 41, 41);
+  
+}
+
+.list_1 span{color: chartreuse;}
+
+.list_2 span {color: rgba(93, 141, 165, 0.849);}
+
+
+
+.gateaux{width:60%;border-radius:30px; }
+
+
+span{color: rgb(6, 102, 39);}
+
+
+
+
+
+
+
+.demo {
+  width: 60%;
+  display: block;
+  margin: 40px auto;
+}
+
+li {
+  list-style-type: none;
+}
+
+li:before
+{
+  content: '✔ '; 
+}

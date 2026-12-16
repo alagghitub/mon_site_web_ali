@@ -1,0 +1,39 @@
+/* Votre CSS ici */
+
+
+
+
+
+
+
+
+
+/* Style de base */
+
+section {
+  background:#EEEEEE;
+  display:flex;
+}
+div {
+  border:1px solid black;
+  flex:1;
+  padding:1em;
+}
+
+span {
+  text-transform: uppercase;
+}
+
+.red{color: crimson;}
+
+.noir{color: black;}
+
+p.hello{color: white;}
+
+h2{color: plum;}
+
+.green{color: chartreuse;}
+
+h3{color: blueviolet;}
+
+.white{background-color: white;}
